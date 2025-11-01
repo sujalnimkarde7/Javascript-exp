@@ -1,0 +1,223 @@
+/* Custom Fonts (assuming Inter is used from HTML link) */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f0f4f8; /* Light blue/grey background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+  margin: 0;
+}
+
+h4 {
+    color: #000000;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px; 
+  text-align: center;
+  /* Add relative positioning for absolute child (logout button) */
+  position: relative; 
+}
+
+/* New CSS class to hide the button initially */
+.initially-hidden {
+    display: none;
+}
+
+/* New Logout Button Styling */
+.btn-logout {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 8px 15px;
+    font-size: 14px;
+    background-color: #4b5563; /* Darker grey for distinction */
+    color: white;
+    box-shadow: none !important; /* Override other button styles */
+    flex: none; /* Override flex property from .btn */
+    width: auto;
+}
+
+.btn-logout:hover {
+    background-color: #1f2937;
+}
+
+/* Headings */
+.main-title {
+  color: #1e3a8a; /* Dark blue title */
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 700;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-title .icon {
+  margin-right: 10px;
+  font-size: 24px;
+}
+
+/* Form Layout - Grid for two-column sections */
+#studentForm {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.form-group {
+  text-align: left;
+}
+
+/* Two-column layout for select fields and smaller inputs */
+.half-width {
+    grid-column: span 1;
+}
+
+/* Adjust layout for large screens */
+@media (min-width: 500px) {
+    #studentForm {
+        grid-template-columns: 1fr 1fr;
+    }
+    /* Full-width fields must span both columns */
+    .form-group:not(.half-width) {
+        grid-column: 1 / -1; 
+    }
+}
+
+/* Input Styling */
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #4b5563; /* Grey text */
+}
+
+input, select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #cbd5e1; /* Light border */
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s;
+  background-color: #f9fafb;
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #3b82f6; /* Primary blue on focus */
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+  background-color: #ffffff;
+}
+
+/* Validation States */
+.valid {
+  border-color: #10b981; /* Green */
+  background-color: #ecfdf5; /* Light Green */
+}
+.valid:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3);
+}
+.invalid {
+  border-color: #ef4444; /* Red */
+  background-color: #fef2f2; /* Light Red */
+}
+.invalid:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.3);
+}
+
+.error-message {
+  color: #ef4444;
+  font-size: 13px;
+  margin-top: 5px;
+  min-height: 18px; /* Maintain consistent layout */
+  display: block;
+}
+
+/* Buttons */
+.button-group {
+  grid-column: 1 / -1; /* Full width for button group */
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, box-shadow 0.3s;
+  flex: 1; /* Distribute space evenly */
+}
+
+.btn-primary {
+  background-color: #10b981; /* Success Green */
+  color: white;
+}
+.btn-primary:hover {
+  background-color: #059669;
+  box-shadow: 0 4px 6px rgba(16, 185, 129, 0.2);
+}
+
+.btn-secondary {
+  background-color: #f59e0b; /* Warning Yellow/Orange */
+  color: white;
+}
+.btn-secondary:hover {
+  background-color: #d97706;
+  box-shadow: 0 4px 6px rgba(245, 158, 11, 0.2);
+}
+
+/* Success Screen Styling */
+.success-screen {
+  display: none;
+  padding: 40px 20px;
+}
+.success-title {
+  color: #10b981;
+  font-size: 32px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-title .icon-lg {
+    margin-left: 10px;
+    font-size: 36px;
+}
+
+.success-screen p {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.success-screen strong {
+    color: #1e3a8a;
+}
+
+/* Removed unneeded .btn-ghost styles */

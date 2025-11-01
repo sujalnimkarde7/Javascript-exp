@@ -1,0 +1,163 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5; /* Lighter, modern background */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 550px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px; /* Softer corners */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Modern shadow */
+    width: 100%; /* Ensure it respects max-width */
+}
+
+h1 {
+    color: #007bff; /* Primary blue color */
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 3px double #007bff;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+    margin-top: 25px;
+    font-size: 1.3em;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 25px 0;
+}
+
+/* Section for inputs and buttons */
+.array-section {
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Space between elements in the row */
+}
+
+label {
+    width: 120px;
+    font-weight: bold;
+    color: #555;
+    flex-shrink: 0; /* Prevent label from shrinking */
+}
+
+input[type="text"] {
+    flex-grow: 1; /* Allow input to fill remaining space */
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    transition: border-color 0.2s;
+    min-width: 0; /* Fix flex issue on some browsers */
+}
+
+input[type="text"]:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.btn {
+    padding: 10px 15px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+    flex-shrink: 0; /* Prevents button from shrinking */
+    font-weight: bold;
+}
+
+.btn:hover:not(:disabled) {
+    background: #0056b3;
+    transform: translateY(-1px);
+}
+
+.btn:disabled {
+    background-color: #a0a0a0;
+    cursor: not-allowed;
+}
+
+/* Array Display */
+#array-display {
+    background: #e9ecef; /* Light grey background for array */
+    padding: 15px;
+    border-radius: 8px;
+    min-height: 24px;
+    border: 1px solid #ced4da;
+}
+
+#array-content {
+    font-size: 1.1em;
+    font-family: 'Courier New', Courier, monospace; /* Monospace for array content */
+    color: #333;
+    margin: 0;
+    white-space: pre-wrap;
+    word-break: break-all; /* Ensures long strings/arrays don't overflow */
+}
+
+/* Message/Result Styling */
+.result-row {
+    margin-top: -5px; 
+    margin-bottom: 15px;
+    padding-left: 130px; /* Aligns the message box under the input field, past the label */
+    min-height: 20px;
+}
+
+/* Special alignment for the 'Set Array Size' message since its label is shorter */
+#size-message-container, #add-element-message-container {
+    padding-left: 0; /* Let it span the full width of the container */
+}
+
+.message, .error {
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.95em;
+    margin-top: 10px;
+}
+h4 {
+    color: #000000;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+/* Success Message */
+.message {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    border-left: 5px solid #155724;
+}
+
+/* Error Message */
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    border-left: 5px solid #721c24;
+}
+
+.result-row {
+    margin-top: -5px; 
+    margin-bottom: 15px;
+    padding-left: 0px; /* This handles alignment for the new index inputs */
+    min-height: 20px;
+}
+

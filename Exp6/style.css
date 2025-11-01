@@ -1,0 +1,151 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  /* Lighter, modern background */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 550px;
+  /* Slightly wider for better layout */
+  margin: 40px auto;
+  background: #fff;
+  padding: 40px;
+  /* Increased padding */
+  border-radius: 12px;
+  /* Softer corners */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  /* Modern shadow */
+}
+
+h1 {
+  color: #007bff;
+  /* Primary blue color */
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #333;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+  margin-top: 25px;
+}
+
+.array-section,
+.operation-section {
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* Space between elements in the row */
+}
+
+label {
+  display: block;
+  /* Make label occupy full space */
+  width: 120px;
+  font-weight: bold;
+  color: #555;
+}
+
+input[type="text"],
+input[type="number"] {
+  flex-grow: 1;
+  /* Allow input to fill remaining space */
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+  flex-shrink: 0;
+  /* Prevents button from shrinking */
+}
+
+.btn:hover {
+  background: #0056b3;
+  transform: translateY(-1px);
+}
+
+/* New style for Empty Array button to take full width */
+.full-width-btn {
+  flex-grow: 1;
+  /* Allow it to fill the space in the operation section */
+}
+
+#arrayDisplay {
+  background: #e9ecef;
+  /* Light grey background for array */
+  padding: 15px;
+  border-radius: 8px;
+  min-height: 24px;
+  margin-bottom: 20px;
+  font-size: 1.1em;
+  font-family: 'Courier New', Courier, monospace;
+  /* Monospace for array content */
+  word-wrap: break-word;
+}
+
+/* New Inline Result Styling */
+.result-row {
+  margin-top: -10px;
+  /* Pull it up a bit closer to the input/button */
+  margin-bottom: 15px;
+  padding-left: 0px;
+  /* Aligned to the left edge of the container */
+}
+
+.inline-result-box {
+  display: block;
+  background: #f3f7fa;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.9em;
+  color: #222;
+  text-align: left;
+  min-height: 20px; /* ⭐ Improved consistency: Set a clear min-height for all boxes ⭐ */
+  white-space: pre-wrap;
+  border-left: 3px solid #007bff;
+  /* Indicator stripe (will be changed by JS on error/success) */
+}
+
+/* ⭐ Size result box must align with the input field, so we use margin to push it over. ⭐ */
+.size-result-row {
+  margin-left: 130px; /* Align below the size input */
+}
+
+.operation-result-row {
+  /* Aligns below the input fields in the operation sections */
+  margin-left: 130px;
+}
+
+/* The add-element result box is now handled by .operation-result-row since its structure is the same */
+
+
+h4 {
+  color: #000000;
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}

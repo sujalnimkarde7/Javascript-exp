@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Array Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+              <h4>Name : Rahul Bhale | Roll no. : 42307 | Batch : Q7</h4>
+
+        <h1>Dynamic Array Manager</h1>
+
+        <h2>1. Set Array Size</h2>
+        <div class="array-section">
+            <label for="array-size-input">Enter Array Size:</label>
+            <input type="text" id="array-size-input" placeholder="e.g., 5" size="10">
+            <button id="set-size-btn" class="btn">Set Size</button>
+        </div>
+        <div id="size-message-container" class="result-row"></div>
+
+        <hr>
+
+        <h2>2. Add Elements</h2>
+        <div class="array-section">
+            <label for="element-input">Add Element:</label>
+            <input type="text" id="element-input" placeholder="e.g., hello, 10, [1, 2]" size="30" disabled>
+            <button id="add-element-btn" class="btn">Enter Element</button>
+        </div>
+        <div id="add-element-message-container" class="result-row"></div>
+
+        <hr>
+
+        <h2>3. Live Array State</h2>
+        <div id="max-size-display-text" style="text-align: center; margin-bottom: 15px; font-weight: bold; color: #555;">
+             Max Size: <span id="max-size-display">Not Set</span>
+        </div>
+        <div id="array-display">
+            <pre id="array-content">[]</pre>
+        </div>
+
+        <hr>
+
+        <h2>4. Check if Element at Index is an Array</h2>
+        <div class="array-section">
+            <label for="index-check-input">Enter Index:</label>
+            <input type="text" id="index-check-input" placeholder="e.g., 0" size="10" disabled>
+            <button id="check-index-btn" class="btn">Check Index</button>
+        </div>
+        <div id="index-check-message-container" class="result-row"></div>
+
+        <hr>
+        
+        <h2>5. Remove Element by Index</h2>
+        <div class="array-section">
+            <label for="remove-index-input">Enter Index:</label>
+            <input type="text" id="remove-index-input" placeholder="e.g., 2" size="10" disabled>
+            <button id="remove-element-btn" class="btn">Remove Element</button>
+        </div>
+        <div id="remove-element-message-container" class="result-row"></div>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

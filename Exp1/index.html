@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Area Calculator</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <div class="container">
+        <h4>Name : Rahul Bhale | Roll no. : 42307 | Batch : Q7</h4>
+        <h1>Shape Area Calculator</h1>
+
+        <p>Enter dimensions below to calculate the area for each shape.</p>
+
+        <section class="shape-section">
+            <h2>Triangle Area (Heron's Formula)</h2>
+            <div class="input-group">
+                <label for="triangleSideA">Side A:</label>
+                <input type="number" id="triangleSideA" step="any" placeholder="e.g., 3">
+            </div>
+            <div class="input-group">
+                <label for="triangleSideB">Side B:</label>
+                <input type="number" id="triangleSideB" step="any" placeholder="e.g., 4">
+            </div>
+            <div class="input-group">
+                <label for="triangleSideC">Side C:</label>
+                <input type="number" id="triangleSideC" step="any" placeholder="e.g., 5">
+            </div>
+            <button id="calculateTriangle">Calculate Triangle Area</button>
+            <p id="triangleResult" class="result-output"></p>
+        </section>
+
+        <section class="shape-section">
+            <h2>Rectangle Area</h2>
+            <div class="input-group">
+                <label for="rectangleLength">Length:</label>
+                <input type="number" id="rectangleLength" step="any" placeholder="e.g., 10">
+            </div>
+            <div class="input-group">
+                <label for="rectangleWidth">Width:</label>
+                <input type="number" id="rectangleWidth" step="any" placeholder="e.g., 6">
+            </div>
+            <button id="calculateRectangle">Calculate Rectangle Area</button>
+            <p id="rectangleResult" class="result-output"></p>
+        </section>
+
+        <section class="shape-section">
+            <h2>Circle Area</h2>
+            <div class="input-group">
+                <label for="circleRadius">Radius:</label>
+                <input type="number" id="circleRadius" step="any" placeholder="e.g., 7">
+            </div>
+            <button id="calculateCircle">Calculate Circle Area</button>
+            <p id="circleResult" class="result-output"></p>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
